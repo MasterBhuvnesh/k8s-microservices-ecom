@@ -1,0 +1,97 @@
+version: '3.8'
+
+services:
+  # API Gateway
+  gateway:
+    build:
+      context: ./services/gateway-service
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - AUTH_SERVICE_URL=http://auth-service:3005
+      - ORDERS_SERVICE_URL=http://orders-service:3001
+      - PRODUCTS_SERVICE_URL=http://products-service:3002
+    depends_on:
+      - auth-service
+      - orders-service
+      - products-service
+    networks:
+      - microservices
+
+  # Auth Service
+  auth-service:
+    build:
+      context: ./services/auth-service
+      dockerfile: Dockerfile
+    ports:
+      - "3005:3005"
+    environment:
+      - PORT=3005
+      - JWT_SECRET=your-super-secret-jwt-key
+    volumes:
+      - auth-data:/app/data
+    networks:
+      - microservices
+
+  # Orders Service
+  orders-service:
+    build:
+      context: ./services/orders-service
+      dockerfile: Dockerfile
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+    volumes:
+      - orders-data:/app/data
+    networks:
+      - microservices
+
+  # Products Service
+  products-service:
+    build:
+      context: ./services/products-service
+      dockerfile: Dockerfile
+    ports:
+      - "3002:3002"
+    environment:
+      - PORT=3002
+    volumes:
+      - products-data:/app/data
+    networks:
+      - microservices
+
+  # Frontend Client
+  frontend-client:
+    build:
+      context: ./services/frontend-client
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    depends_on:
+      - gateway
+    networks:
+      - microservices
+
+  # Frontend Admin
+  frontend-admin:
+    build:
+      context: ./services/frontend-admin
+      dockerfile: Dockerfile
+    ports:
+      - "8081:8081"
+    depends_on:
+      - gateway
+    networks:
+      - microservices
+
+networks:
+  microservices:
+    driver: bridge
+
+volumes:
+  auth-data:
+  orders-data:
+  products-data:

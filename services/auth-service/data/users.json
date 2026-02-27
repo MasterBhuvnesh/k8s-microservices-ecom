@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@example.com",
+      "password": "$2a$10$N9qo8uLOickgx2ZMRZoMy.Mrq4H0sYttJLcCdQ6HvPBqPwVy7.4LG",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "email": "user@example.com",
+      "password": "$2a$10$N9qo8uLOickgx2ZMRZoMy.Mrq4H0sYttJLcCdQ6HvPBqPwVy7.4LG",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "email": "bhuvii@gmail.com",
+      "password": "$2a$10$d.NTyj81z7bvD2VJspDJVO8qewvuuDvW3gX/NkgWd.uCRy.Ko2ifS",
+      "role": "admin"
+    },
+    {
+      "id": 4,
+      "email": "bhuvneshverma2904@gmail.com",
+      "password": "$2a$10$HCaWYzBzMN5aUah654QX9.1jZYryO5OfIq5fK.DT7YUcvfILxylKC",
+      "role": "user"
+    },
+    {
+      "id": 5,
+      "email": "bhuvneshverma2005@gmail.com",
+      "password": "$2a$10$gqYv56qAqkoYJJhPO.G4CuBeJuHpVdgRtaCwpI.NiKnxex40EAiz.",
+      "role": "admin"
+    },
+    {
+      "id": 6,
+      "email": "vermabp_1@rknec.edu",
+      "password": "$2a$10$nFPvkw5pz5xIcL8CHYXtuumkQdrN3xQVp7uVFwqygONjko0vtmRnu",
+      "role": "user"
+    },
+    {
+      "id": 7,
+      "email": "a@abc.com",
+      "password": "$2a$10$/J5kB/oBLLlsiRDUC/dDguHB5jfcu7fAntWLywuDLOgXe6SSm7o2q",
+      "role": "admin"
+    }
+  ],
+  "nextId": 8,
+  "tokenBlacklist": []
+}

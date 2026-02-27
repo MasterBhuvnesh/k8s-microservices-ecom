@@ -1,0 +1,13 @@
+{
+  "orders": [
+    {
+      "id": 3,
+      "product": "iPad Pro",
+      "quantity": 6,
+      "price": 1099,
+      "userId": "5",
+      "createdAt": "2026-02-26T19:42:25.449Z"
+    }
+  ],
+  "nextId": 4
+}

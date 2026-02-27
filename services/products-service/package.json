@@ -1,0 +1,17 @@
+{
+  "name": "products-service",
+  "version": "1.0.0",
+  "description": "Products microservice",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "common-logger": "workspace:*",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}

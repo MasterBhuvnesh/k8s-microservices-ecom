@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  --color-background: #F6F5EC;
+  --color-foreground: #2A2420;
+
+  --color-card: #FFFFFF;
+  --color-card-foreground: #2A2420;
+
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #2A2420;
+
+  --color-primary: #B29079;
+  --color-primary-foreground: #FFFFFF;
+
+  --color-secondary: #EFE7DA;
+  --color-secondary-foreground: #2A2420;
+
+  --color-muted: #EFE7DA;
+  --color-muted-foreground: #786C60;
+
+  --color-accent: #EFE7DA;
+  --color-accent-foreground: #2A2420;
+
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #FFFFFF;
+
+  --color-border: #E1DACA;
+  --color-input: #E1DACA;
+  --color-ring: #B29079;
+
+  --radius-lg: 0.5rem;
+  --radius-md: calc(var(--radius-lg) - 2px);
+  --radius-sm: calc(var(--radius-lg) - 4px);
+}
+
+@layer base {
+
+  *,
+  *::before,
+  *::after {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}

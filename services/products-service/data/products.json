@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 998,
+      "updatedAt": "2026-02-27T05:00:17.254Z"
+    },
+    {
+      "id": 2,
+      "name": "Phone",
+      "price": 699
+    },
+    {
+      "id": 3,
+      "name": "iPad Pro",
+      "price": 1099,
+      "createdAt": "2026-02-26T16:40:26.945Z"
+    }
+  ],
+  "nextId": 4
+}

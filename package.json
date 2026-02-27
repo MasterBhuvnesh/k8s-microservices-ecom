@@ -1,0 +1,26 @@
+{
+  "name": "microservice-auth-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Microservice Auth Service Architecture with pnpm workspace",
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "dev:gateway": "pnpm --filter gateway run dev",
+    "dev:auth": "pnpm --filter auth-service run dev",
+    "dev:orders": "pnpm --filter orders-service run dev",
+    "dev:products": "pnpm --filter products-service run dev",
+    "start": "pnpm -r --parallel run start",
+    "start:gateway": "pnpm --filter gateway run start",
+    "start:auth": "pnpm --filter auth-service run start",
+    "start:orders": "pnpm --filter orders-service run start",
+    "start:products": "pnpm --filter products-service run start",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
